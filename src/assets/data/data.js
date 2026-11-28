@@ -37,8 +37,8 @@ export const data = {
             date: '28',
             day: 'Sabtu',
             hours: {
-                start: '13.00',
-                finish: '15.00'
+                start: '10.00',
+                finish: '12.00'
             }
         },
         address: 'Pranan, Banjaroya, Kalibawang, Kulon Progo',
